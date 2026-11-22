@@ -22,6 +22,30 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
+    slug: "quick-notes",
+    title: "Quick Notes",
+    status: "Live",
+    description:
+      "A free, open-source writing app with live Markdown, public share links, and an MCP server for Claude and Cursor.",
+    overview: [
+      "Quick Notes opens directly to a blank page on desktop and mobile. CodeMirror renders headings, checklists, and code as you type, and guest drafts stay in the browser. You can export any note as Markdown or plain text.",
+      "An optional account lets you save notes to Neon Postgres, open saved notes on another device, and publish a view-only link. An MCP server lets Claude, Cursor, and other compatible clients work with your saved notes through scoped access tokens.",
+    ],
+    bullets: [
+      "Live Markdown with interactive checklists, headings, and syntax-highlighted code blocks.",
+      "Browser autosave for guest drafts, explicit cloud saves for accounts, and share links you can revoke.",
+      "MCP access with read-only or read-and-write tokens that you can revoke independently.",
+    ],
+    image: "/projects/quick-notes.webp",
+    siteLink: "https://www.quicknotes.site",
+    githubLink: "https://github.com/Piyushrathoree/QuickNotes",
+    tech: ["TypeScript", "Next.js", "CodeMirror", "Better Auth", "PostgreSQL", "Drizzle ORM"],
+    year: "2026",
+    featured: true,
+    tag: "Open source",
+    role: "Full-stack development",
+  },
+  {
     slug: "verdict-reviews",
     title: "Verdict Reviews",
     status: "Live",
