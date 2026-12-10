@@ -25,6 +25,7 @@ export const EXPERIENCE: Experience[] = [
   {
     company: "ResponseNet",
     url: "https://responsenet.org",
+    logo: "/logos/responsenet.png",
     role: "Software Engineer Intern",
     period: "Present",
     summary:
@@ -33,6 +34,7 @@ export const EXPERIENCE: Experience[] = [
       {
         name: "ImpactVolunteer",
         url: "https://impactvolunteer.com",
+        logo: "/logos/impactvolunteer.png",
         tagline: "Volunteer opportunities, events, and nonprofit platform",
         bullets: [],
         tech: [],
@@ -40,6 +42,7 @@ export const EXPERIENCE: Experience[] = [
       {
         name: "ImpactMatrix",
         url: "https://impactmatrix.com",
+        logo: "/logos/impactmatrix.png",
         tagline: "Impact coordination and reporting platform",
         bullets: [],
         tech: [],
