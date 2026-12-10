@@ -85,12 +85,13 @@ export default function RootLayout({
       <head>
 
 
-<Script
+{/* <Script
   src="https://t.raah.dev/script.js"
   data-pid="proj_dk4kw7brvysgqq50"
   data-domain="piyush.social"
   strategy="afterInteractive"
-/>
+/> */}
+        <Script defer src="https://tracker.01piyush008.workers.dev/trail.js" data-site="site_8df50cc7c94a4e53975fd50469b92dfa" />
         <JsonLd />
       </head>
       <body>
