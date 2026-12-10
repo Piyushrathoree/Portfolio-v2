@@ -23,6 +23,30 @@ export type Experience = {
 
 export const EXPERIENCE: Experience[] = [
   {
+    company: "ResponseNet",
+    url: "https://responsenet.org",
+    role: "Software Engineer Intern",
+    period: "Present",
+    summary:
+      "Contributing to feature development and testing across two social-impact products.",
+    products: [
+      {
+        name: "ImpactVolunteer",
+        url: "https://impactvolunteer.com",
+        tagline: "Volunteer opportunities, events, and nonprofit platform",
+        bullets: [],
+        tech: [],
+      },
+      {
+        name: "ImpactMatrix",
+        url: "https://impactmatrix.com",
+        tagline: "Impact coordination and reporting platform",
+        bullets: [],
+        tech: [],
+      },
+    ],
+  },
+  {
     company: "Studio1HQ",
     url: "https://studio1hq.com",
     logo: "/logos/studio1hq.png",

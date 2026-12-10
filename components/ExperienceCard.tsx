@@ -29,18 +29,22 @@ function ProductBlock({ product }: { product: Product }) {
         )}
       </div>
       <p className="mt-1.5 text-[12px] text-dim">{product.tagline}</p>
-      <ul className="mt-3 list-disc space-y-2 pl-4 marker:text-muted">
-        {product.bullets.map((b) => (
-          <li key={b} className="text-[12px] leading-relaxed text-dim">
-            {b}
-          </li>
-        ))}
-      </ul>
-      <div className="mt-3 flex flex-wrap gap-1.5">
-        {product.tech.map((t) => (
-          <TechChip key={t} name={t} />
-        ))}
-      </div>
+      {product.bullets.length > 0 && (
+        <ul className="mt-3 list-disc space-y-2 pl-4 marker:text-muted">
+          {product.bullets.map((b) => (
+            <li key={b} className="text-[12px] leading-relaxed text-dim">
+              {b}
+            </li>
+          ))}
+        </ul>
+      )}
+      {product.tech.length > 0 && (
+        <div className="mt-3 flex flex-wrap gap-1.5">
+          {product.tech.map((t) => (
+            <TechChip key={t} name={t} />
+          ))}
+        </div>
+      )}
     </div>
   );
 }
