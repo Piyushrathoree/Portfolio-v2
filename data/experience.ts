@@ -21,8 +21,8 @@ export type Experience = {
   products: Product[];
 };
 
-export const EXPERIENCE: Experience[] = [
-  {
+export const EXPERIENCE_BY_COMPANY = {
+  responseNet: {
     company: "ResponseNet",
     url: "https://responsenet.org",
     logo: "/logos/responsenet.png",
@@ -49,7 +49,7 @@ export const EXPERIENCE: Experience[] = [
       },
     ],
   },
-  {
+  studio1: {
     company: "Studio1HQ",
     url: "https://studio1hq.com",
     logo: "/logos/studio1hq.png",
@@ -100,4 +100,9 @@ export const EXPERIENCE: Experience[] = [
       },
     ],
   },
+} satisfies Record<string, Experience>;
+
+export const EXPERIENCE: Experience[] = [
+  EXPERIENCE_BY_COMPANY.responseNet,
+  EXPERIENCE_BY_COMPANY.studio1,
 ];

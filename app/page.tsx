@@ -13,7 +13,7 @@ import { Reveal } from "@/components/Reveal";
 import { Section } from "@/components/Section";
 import { SocialLinks } from "@/components/SocialLinks";
 import { TechBadge } from "@/components/TechIcon";
-import { EXPERIENCE } from "@/data/experience";
+import { EXPERIENCE, EXPERIENCE_BY_COMPANY } from "@/data/experience";
 import { PROFILE } from "@/data/profile";
 import { FEATURED_PROJECTS } from "@/data/projects";
 import { SKILLS } from "@/data/skills";
@@ -50,8 +50,8 @@ function InlineRef({
 export default async function Home() {
   const posts = (await getAllBlogs()).slice(0, 3);
   const profiles = await getSocialProfiles();
-  const studio = EXPERIENCE[0];
-  const [assetsnip, raah] = studio.products;
+  const { responseNet, studio1 } = EXPERIENCE_BY_COMPANY;
+  const [assetsnip, raah] = studio1.products;
 
   return (
     <>
@@ -76,17 +76,22 @@ export default async function Home() {
             <span className="text-accent">boring in production</span>.
           </p>
           <p>
-            Most recently at{" "}
-            <InlineRef href={studio.url!} logo={studio.logo}>
-              {studio.company}
+            I&apos;m currently a software engineering intern at{" "}
+            <InlineRef href={responseNet.url} logo={responseNet.logo}>
+              {responseNet.company}
             </InlineRef>
-            , where I built and shipped{" "}
-            <InlineRef href={assetsnip.url!} logo={assetsnip.logo}>
+            , where I develop and test features for social-impact products.
+            Previously, at{" "}
+            <InlineRef href={studio1.url} logo={studio1.logo}>
+              Studio1
+            </InlineRef>
+            , I built and shipped{" "}
+            <InlineRef href={assetsnip.url} logo={assetsnip.logo}>
               {assetsnip.name}
             </InlineRef>{" "}
-            solo — a browser extension, web app, API, and billing — and rebuilt
-            the backend and dashboard for{" "}
-            <InlineRef href={raah.url!} logo={raah.logo}>
+            solo, including its browser extension, web app, API, and billing.
+            I also rebuilt the backend and dashboard for{" "}
+            <InlineRef href={raah.url} logo={raah.logo}>
               {raah.name}
             </InlineRef>
             .
